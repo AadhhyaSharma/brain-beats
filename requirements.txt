@@ -1,0 +1,1 @@
+# no external dependencies — pure Python stdlib
